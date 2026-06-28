@@ -1,0 +1,6 @@
+{
+  "name": "SKY",
+  "description": "사주 오행과 하루 컨디션을 분석해 맞춤형 성장 마인드셋과 반성(회고) 가이드를 제공하는 자기성찰 솔루션",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

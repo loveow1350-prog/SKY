@@ -1,0 +1,75 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Hanken Grotesk", "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-serif: "Noto Serif", Georgia, serif;
+  
+  --color-brand-primary: #904a43;
+  --color-brand-secondary: #795368;
+  --color-brand-bg: #faf9f6;
+  --color-brand-card: #ffffff;
+  
+  --color-element-wood: #2e7d32;
+  --color-element-fire: #d84315;
+  --color-element-earth: #fbc02d;
+  --color-element-metal: #78909c;
+  --color-element-water: #1565c0;
+}
+
+@layer utilities {
+  .glass-panel {
+    background: rgba(251, 249, 251, 0.7);
+    backdrop-filter: blur(20px);
+    -webkit-backdrop-filter: blur(20px);
+    border: 1px solid rgba(118, 132, 159, 0.1);
+  }
+  
+  .luxury-card {
+    background: linear-gradient(145deg, #0d1c32, #181837);
+    box-shadow: 0 10px 30px rgba(13, 28, 50, 0.08);
+    border: 1px solid rgba(254, 214, 91, 0.2);
+  }
+  
+  .luxury-card-light {
+    background: #ffffff;
+    box-shadow: 0 10px 30px rgba(13, 28, 50, 0.04);
+    border: 1px solid rgba(13, 28, 50, 0.05);
+  }
+  
+  .gold-accent {
+    color: #fed65b;
+  }
+  
+  .texture-bg {
+    background-image: 
+      radial-gradient(circle at 20% 30%, rgba(144, 74, 67, 0.08) 0%, transparent 40%),
+      radial-gradient(circle at 80% 70%, rgba(121, 83, 104, 0.06) 0%, transparent 50%);
+  }
+
+  .hide-scrollbar::-webkit-scrollbar {
+    display: none;
+  }
+  .hide-scrollbar {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+  }
+}
+
+@keyframes float {
+  0% { transform: translateY(0px); }
+  50% { transform: translateY(-6px); }
+  100% { transform: translateY(0px); }
+}
+
+.animate-float {
+  animation: float 5s ease-in-out infinite;
+}
+
+.animate-float-delay-1 {
+  animation: float 5s ease-in-out 1.2s infinite;
+}
+
+.animate-float-delay-2 {
+  animation: float 5s ease-in-out 2.4s infinite;
+}
+
